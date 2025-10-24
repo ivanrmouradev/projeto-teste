@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pokedex Avançada</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="app-container">
+        <h1>Pokédex</h1>
+
+        <div class="controls-section">
+            <input type="text" id="search-input" placeholder="Buscar por nome ou ID...">
+            <select id="type-filter">
+                <option value="">Todos os Tipos</option>
+                </select>
+        </div>
+
+        <div id="pokedex-layout">
+            
+            <div id="pokemon-list-container" class="panel list-panel">
+                <ul id="pokemon-list">
+                    </ul>
+                <button id="load-more-btn">Carregar Mais</button>
+            </div>
+            
+            <div id="detail-panel" class="panel detail-panel">
+                <div id="pokemon-details">
+                    <p class="loading-message">Selecione um Pokémon na lista.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,184 @@
+:root {
+    --color-primary: #CC0000; /* Vermelho Pokedex */
+    --color-secondary: #333333; /* Preto/Cinza Escuro */
+    --color-background: #E0E0E0; /* Cinza claro */
+}
+
+/* Estilos Globais */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: var(--color-background);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+#app-container {
+    width: 90%;
+    max-width: 1000px;
+    background-color: white;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+    text-align: center;
+}
+
+h1 {
+    color: var(--color-primary);
+    text-shadow: 1px 1px var(--color-secondary);
+    margin-bottom: 20px;
+}
+
+/* Layout Principal do Pokedex */
+#pokedex-layout {
+    display: flex;
+    gap: 20px;
+    margin-top: 20px;
+    border: 10px solid var(--color-secondary);
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.panel {
+    padding: 15px;
+    height: 600px;
+    overflow-y: auto;
+}
+
+/* Painel da Lista (Esquerdo) */
+.list-panel {
+    flex: 1;
+    background-color: #f0f0f0;
+    border-right: 5px solid var(--color-secondary);
+}
+
+#pokemon-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+/* Card da Lista */
+.pokemon-list-item {
+    background-color: #ffffff;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    margin-bottom: 10px;
+    padding: 10px;
+    text-align: left;
+    cursor: pointer;
+    transition: transform 0.2s, box-shadow 0.2s;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.pokemon-list-item:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.pokemon-list-item h3 {
+    margin: 0;
+    text-transform: capitalize;
+    font-size: 1.1em;
+}
+
+.pokemon-list-item span {
+    color: #666;
+    font-size: 0.9em;
+}
+
+/* Painel de Detalhes (Direito - Estilo de tela do Pokedex) */
+.detail-panel {
+    flex: 2;
+    background-color: #4CAF50; /* Verde escuro (cor de tela antiga) */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#pokemon-details {
+    background-color: #E0E0E0; /* Fundo da área de visualização */
+    padding: 20px;
+    border-radius: 5px;
+    width: 90%;
+    max-height: 90%;
+    overflow-y: auto;
+    text-align: center;
+}
+
+.loading-message {
+    color: var(--color-secondary);
+    font-size: 1.2em;
+}
+
+/* Card de Detalhes */
+.detail-card h2 {
+    color: var(--color-primary);
+    text-transform: capitalize;
+    margin-bottom: 5px;
+}
+
+.detail-card img {
+    width: 200px;
+    height: 200px;
+    object-fit: contain;
+    margin: 10px 0;
+    background: white; /* Para destacar a imagem */
+    border-radius: 50%;
+    padding: 5px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.detail-types {
+    margin-bottom: 15px;
+}
+
+.type-badge {
+    display: inline-block;
+    padding: 5px 10px;
+    border-radius: 5px;
+    margin: 5px 5px 0;
+    color: white;
+    font-weight: bold;
+    text-transform: uppercase;
+    font-size: 0.85em;
+    box-shadow: 1px 1px 2px rgba(0, 0, 0, 0.2);
+}
+
+/* Seção de Controles (Filtro/Busca) */
+.controls-section {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+#search-input, #type-filter {
+    padding: 10px;
+    border: 2px solid var(--color-primary);
+    border-radius: 5px;
+}
+
+/* Botão Carregar Mais */
+#load-more-btn {
+    width: 100%;
+    padding: 10px;
+    background-color: #007bff; /* Azul */
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+#load-more-btn:hover {
+    background-color: #0056b3;
+}
+
+/* Estilos de Cores de Tipos (Mantenha as cores em JS, mas se quiser adicionar classes CSS para tipos...) */
+/* .type-grass, .type-fire, etc. */
